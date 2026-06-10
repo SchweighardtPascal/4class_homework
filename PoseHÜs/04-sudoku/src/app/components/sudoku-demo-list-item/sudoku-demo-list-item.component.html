@@ -1,0 +1,11 @@
+<div class="sudoku-demo-item">
+  <div class="header">
+    <h1 class="sudoku-title">{{ sudoku().title }}</h1>
+    <button class="expand-button" (click)="onButtonClick()">Expand</button>
+  </div>
+
+  <div class="sudoku-content" [hidden]="!expanded">
+    <app-sudoku-table [board]="sudoku().cells"></app-sudoku-table>
+  </div>
+</div>
+

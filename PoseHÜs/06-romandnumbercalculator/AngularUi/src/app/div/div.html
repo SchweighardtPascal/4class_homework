@@ -1,0 +1,30 @@
+<h2>Division Calculator for Roman Numerals</h2>
+
+<form [formGroup]="divForm" (ngSubmit)="onSubmit()" class="simple-form">
+
+  <label for="number1">Number 1:</label>
+  <input id="number1" type="text" formControlName="number1" appRomanCheck />
+
+  @if(divForm.get('number1')?.invalid && divForm.get('number1')?.touched) {
+    <div class="error">Value is invalid.</div>
+  }
+
+  <label for="number2">Number 2:</label>
+  <input id="number2" type="text" formControlName="number2" appRomanCheck />
+
+  @if(divForm.get('number2')?.invalid && divForm.get('number2')?.touched) {
+    <div class="error">Value is invalid.</div>
+  }
+
+  <button type="submit" [disabled]="!divForm.valid">Calculate</button>
+</form>
+
+@if (error() !== '') {
+  <p class="error">An error happened! Please try again later!</p>
+}
+
+@if (result() !== null) {
+  <p>Quotient: {{ result()!.quotient }}</p>
+  <p>Remainder: {{ result()!.remainder }}</p>
+}
+

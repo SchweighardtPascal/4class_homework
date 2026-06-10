@@ -1,0 +1,27 @@
+<div class="sudoku-board">
+  <div class="sudoku-row header-row">
+    <div class="sudoku-cell header-cell"></div>
+    @for (col of board()[0]; track $index) {
+      <div class="header-cell">
+        {{ getColumnLetter($index) }}
+      </div>
+    }
+  </div>
+
+  @for (row of board(); track $index; let rowIndex = $index) {
+    <div class="sudoku-row">
+      <div class="header-cell">
+        {{ rowIndex + 1 }}
+      </div>
+      @for (cell of row; track $index; let colIndex = $index) {
+        <app-sudoku-cell
+          [value]="cell"
+          [row]="rowIndex"
+          [col]="colIndex"
+          [highlighted]="isHighlighted(rowIndex, colIndex)"
+          (cellClick)="onCellClick($event)"
+        ></app-sudoku-cell>
+      }
+    </div>
+  }
+</div>

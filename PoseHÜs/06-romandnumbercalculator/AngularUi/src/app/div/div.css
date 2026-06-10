@@ -1,0 +1,36 @@
+.simple-form {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  gap: 8px;
+}
+
+.simple-form label {
+  font-weight: bold;
+}
+
+.simple-form input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.simple-form button {
+  margin-top: 10px;
+  padding: 6px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.simple-form button:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+

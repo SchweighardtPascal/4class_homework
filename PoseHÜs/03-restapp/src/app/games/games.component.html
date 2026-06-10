@@ -1,0 +1,31 @@
+<h2>Games</h2>
+
+<table class="games-table">
+  <tr>
+    <th>Id</th>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Min Players</th>
+    <th>Max Players</th>
+    <th></th>
+    <th></th>
+  </tr>
+  @for (game of games(); track game.id) {
+    <tr>
+      <td>{{ game.id }}</td>
+      <td>{{ game.name }}</td>
+      <td>{{ game.age }}</td>
+      <td>{{ game.minPlayers ?? '-' }}</td>
+      <td>{{ game.maxPlayers ?? '-' }}</td>
+      <td>
+        <button (click)="router.navigate([`/games/${game.id}`]);">Edit</button>
+      </td>
+      <td>
+        <button (click)="delete(game)">Delete</button>
+      </td>
+    </tr>
+  } @empty {
+    <tr><td colspan="5">No games available</td></tr>
+  }
+</table>
+

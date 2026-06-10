@@ -1,0 +1,29 @@
+<h2>Add Calculator for Roman Numerals</h2>
+
+<form [formGroup]="addForm" (ngSubmit)="onSubmit()" class="simple-form">
+
+  <label for="number1">Number 1:</label>
+  <input id="number1" type="text" formControlName="number1" appRomanCheck/>
+
+  @if(addForm.get('number1')?.invalid && addForm.get('number1')?.touched) {
+    <div class="error">Value is invalid.</div>
+  }
+
+  <label for="number2">Number 2:</label>
+  <input id="number2" type="text" formControlName="number2" appRomanCheck/>
+
+  @if(addForm.get('number2')?.invalid && addForm.get('number2')?.touched) {
+    <div class="error">Value is invalid.</div>
+  }
+
+  <button type="submit" [disabled]="!addForm.valid">Calculate</button>
+</form>
+
+@if (error() !== '') {
+  <p class="error">An error happened! Please try again later!</p>
+}
+
+@if (result() !== null) {
+  <p>Result: {{ result() }}</p>
+}
+

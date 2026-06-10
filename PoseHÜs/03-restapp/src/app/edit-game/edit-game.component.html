@@ -1,0 +1,42 @@
+<h2 class="form-header">Edit Game</h2>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()" class="styled-form">
+  <div class="form-group">
+    <label for="name">Name</label>
+    <input id="name" formControlName="name" />
+    @if (submitted() && form.get('name')?.hasError('required')) {
+      <div class="error">Name is required.</div>
+    }
+  </div>
+
+  <div class="form-group">
+    <label for="age">Age</label>
+    <input id="age" type="number" formControlName="age" />
+    @if (submitted() && form.get('age')?.hasError('min')) {
+      <div class="error">Age must be at least 1.</div>
+    }
+  </div>
+
+  <div class="form-group">
+    <label for="minPlayers">Min Players</label>
+    <input id="minPlayers" type="number" formControlName="minPlayers" />
+    @if (submitted() && form.get('minPlayers')?.hasError('min')) {
+      <div class="error">Minimum players must be at least 1.</div>
+    }
+  </div>
+
+  <div class="form-group">
+    <label for="maxPlayers">Max Players</label>
+    <input id="maxPlayers" type="number" formControlName="maxPlayers" />
+    @if (submitted() && form.get('maxPlayers')?.hasError('min')) {
+      <div class="error">Maximum players must be at least 1.</div>
+    }
+  </div>
+
+  @if (submitted() && form.hasError('minGreaterThanMax')) {
+    <div class="error">Min players must be less than or equal to Max players.</div>
+  }
+
+  <button type="submit">Save</button>
+</form>
+

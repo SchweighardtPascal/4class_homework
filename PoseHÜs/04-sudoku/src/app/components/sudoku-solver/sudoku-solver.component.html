@@ -1,0 +1,13 @@
+<div class="sudoku-solver">
+  @if (error()) {
+    <div class="error-message">
+      <p> {{ error() }}</p>
+    </div>
+  }
+
+  <app-sudoku-table
+    [board]="displayBoard()"
+    [highlightedCells]="highlightedCells()"
+    (cellClick)="onCellClick($event)"
+  ></app-sudoku-table>
+</div>

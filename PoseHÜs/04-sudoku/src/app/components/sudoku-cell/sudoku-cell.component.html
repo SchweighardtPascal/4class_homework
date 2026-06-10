@@ -1,0 +1,5 @@
+<button class="sudoku-cell" [class.highlighted]="highlighted()"
+  [disabled]="!highlighted()" (click)="onClick()">
+  {{ value() }}
+</button>
+

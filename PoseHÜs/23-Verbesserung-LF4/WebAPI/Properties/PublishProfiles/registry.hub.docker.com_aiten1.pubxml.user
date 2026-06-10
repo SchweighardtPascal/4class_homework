@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAKG2uG5HRgEOlrZ9dJGSM1AAAAAACAAAAAAAQZgAAAAEAACAAAADUp79Acia6mx3i/z4xK8lgRF8vyS7HBlNZXYrKCr4rWwAAAAAOgAAAAAIAACAAAAA4lzsFXqAOsYADNAJc7QEqWjL14ZP6/qdC4r75XLT+nSAAAADVcxQDyhOutFsnZx6L8yO0/lIIQYzUkeH3Av5WkSki3UAAAAA2RX0QFZJR+ICIzdfOczWrTc57Xa+3Be1kqkctskzt1n7LyQQXROgQH9LpXMYfk/ZBItwzyFjRkasVVO76fOKk</EncryptedPassword>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2026-05-23T12:39:15.6695440Z||;True|2026-05-21T13:46:17.0164028+02:00||;True|2026-05-21T11:39:40.7383386+02:00||;True|2026-05-20T22:30:26.3339097+02:00||;False|2026-05-20T22:28:20.8028739+02:00||;True|2026-05-20T15:40:03.1470470+02:00||;True|2026-05-19T23:04:31.7350950+02:00||;</History>
+    <LastFailureDetails>
+    </LastFailureDetails>
+  </PropertyGroup>
+</Project>

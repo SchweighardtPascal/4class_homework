@@ -1,0 +1,45 @@
+
+.styled-form {
+  margin-left: 20px;
+  width: 100%;
+  max-width: 500px;
+  font-family: Arial, sans-serif;
+}
+
+.form-group {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #f9f9f9;
+  transition: background-color 0.2s;
+}
+
+.form-group:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.form-group:hover {
+  background-color: #ddd;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+

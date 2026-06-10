@@ -1,0 +1,73 @@
+<h2>Hello Tic Tac Toe!!</h2>
+
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <h4>Table with interaction logic</h4>
+      <div>class binding with pipes</div>
+      <table class="tictactoe-board">
+        <tbody>
+          @for (row of board.boardContent; track $index; let rowIx = $index) {
+          <tr>
+            @for (col of row; track $index; let colIx = $index) {
+            <td [class]="col | playerName | playerClass" (click)="board.set(colIx, rowIx)">
+              {{col | playerName}}
+            </td>
+            }
+          </tr>
+          }
+        </tbody>
+      </table>
+
+    </div>
+    <div class="col">
+      <div>ngClass binding to a function </div>
+      <table class="tictactoe-board">
+        <tbody>
+          @for (row of board.boardContent; track $index; let rowIx = $index) {
+          <tr>
+            @for (col of row; track $index; let colIx = $index) {
+            <td [ngClass]="getCssClass(colIx, rowIx)" (click)="board.set(colIx, rowIx)">
+              {{col | playerName}}
+            </td>
+            }
+          </tr>
+          }
+        </tbody>
+      </table>
+
+      @if (board.winner !== 0) {
+      <h2>The winner is {{board.winner | playerName}}</h2>
+      }
+
+      <button [disabled]="board.winner === 0" (click)="board.restart()">Restart</button>
+
+    </div>
+    <div class="col">
+
+      <h4>Hard-coded table</h4>
+      <table class="tictactoe-board">
+        <tbody>
+          <tr>
+            <td class="occupied-X">X</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td class="occupied-O">O</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>The winner is ...</h2>
+
+      <button>Restart</button>
+    </div>
+  </div>

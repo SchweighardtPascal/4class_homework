@@ -1,0 +1,11 @@
+﻿namespace Core.Entities;
+
+using System.Collections.Generic;
+
+using Base.Core.Entities;
+
+public class Category : EntityObject
+{
+    public required string Description { get; set; }
+    public List<Statement> Statements { get; set; } = [];
+}

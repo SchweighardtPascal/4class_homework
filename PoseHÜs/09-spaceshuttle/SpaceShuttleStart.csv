@@ -1,0 +1,136 @@
+No;LaunchDate;Mission;Shuttle;LaunchPad;LandingSite;Notes
+1;12.04.1981;STS-1;Columbia;LC-39A;Edwards AFB;Erster Raumflug eines wiederverwendbaren Raumfahrzeugs
+2;12.11.1981;STS-2;Columbia;LC-39A;Edwards AFB;Shuttle-Test-Mission, Canadarm erfolgreich getestet
+3;22.03.1982;STS-3;Columbia;LC-39A;White Sands;Shuttle-Test-Mission, einzige Landung eines Shuttles in White Sands
+4;27.06.1982;STS-4;Columbia;LC-39A;Edwards AFB;Shuttle-Test-Mission, geheime Nutzlast des DoD
+5;11.11.1982;STS-5;Columbia;LC-39A;Edwards AFB;Mehrere Nachrichtensatelliten ANIK C-3 und SBS-C ausgesetzt
+6;04.04.1983;STS-6;Challenger;LC-39A;Edwards AFB;TDRS-1 ausgesetzt, erster Außenbordeinsatz bei einer Shuttle-Mission durch Story Musgrave
+7;18.06.1983;STS-7;Challenger;LC-39A;Edwards AFB;Kommunikationssatelliten ANIK C-2 und PALABA B-1 ausgesetzt, Sally Ride ist erste Amerikanerin im All
+8;30.08.1983;STS-8;Challenger;LC-39A;Edwards AFB;Kommunikationssatellit INSAT-1B ausgesetzt
+9;28.11.1983;STS-9;Columbia;LC-39A;Edwards AFB;erste Spacelab-Mission, erstmals sechs Astronauten im Shuttle, erstmals ein Nichtamerikaner an Bord eines Space Shuttle
+10;03.02.1984;STS-41-B;Challenger;LC-39A;KSC;Kommunikationssatelliten WESTAR-VI und PALABA-B2 ausgesetzt, erfolgreicher MMU-Test
+11;06.04.1984;STS-41-C;Challenger;LC-39A;Edwards AFB;LDEF ausgesetzt, Bergung von Solar Maximum Mission
+12;30.08.1984;STS-41-D;Discovery;LC-39A;Edwards AFB;Kommunikationssatelliten SBS-D, TELSTAR-3C und IVSYNCOM IV-2 ausgesetzt
+13;05.10.1984;STS-41-G;Challenger;LC-39A;KSC;Earth Radiation Budget Satellite ausgesetzt
+14;08.11.1984;STS-51-A;Discovery;LC-39A;Edwards AFB;Kommunikationssatelliten TELESAT-H und SYNCOM IV-1 ausgesetzt, Rückholung von PALABA-B2 und WESTAR-IV
+15;25.01.1986;STS-51-C;Discovery;LC-39A;Edwards AFB;Magnum ausgesetzt
+16;12.04.1985;STS-51-D;Discovery;LC-39A;Edwards AFB;Kommunikationssatellit TELESAT-1 ausgesetzt, Start von SYNCOM-IV3 scheitert an fehlerhaftem Zündschalter
+17;29.04.1985;STS-51-B;Challenger;LC-39A;Edwards AFB;Spacelab-Mission, GLOMR nicht ausgesetzt
+18;17.06.1985;STS-51-G;Discovery;LC-39A;Edwards AFB;Kommunikationssatelliten ARABSAT-A, MORELOS-A und TELSTAR-3D ausgesetzt
+19;29.07.1985;STS-51-F;Challenger;LC-39A;Edwards AFB;Spacelab-Mission. Einziger Abort-to-Orbit mit nur zwei Triebwerken und einziger Abbruch nach dem Start. Die Mission konnte trotzdem durchgeführt werden.
+20;27.08.1985;STS-51-I;Discovery;LC-39A;Edwards AFB;Kommunikationssatelliten ASC-1, AUSSAT-1 und SYNCOM-IV4 ausgesetzt
+21;03.10.1985;STS-51-J;Atlantis;LC-39A;Edwards AFB;Zwei DSCS-Satelliten ausgesetzt
+22;30.10.1985;STS-61-A;Challenger;LC-39A;Edwards AFB;D-1-Spacelab-Mission, GLOMR ausgesetzt
+23;27.11.1985;STS-61-B;Atlantis;LC-39A;Edwards AFB;Kommunikationssatelliten MORELOS-B, AUSSAT-2 und SATCOM KU-2 ausgesetzt
+24;12.01.1986;STS-61-C;Columbia;LC-39A;Edwards AFB;Kommunikationssatellit SATCOM KU-1 ausgesetzt
+25;28.01.1986;STS-51-L;Challenger;LC-39B;–;Start des 2. TDRS geplant, zu niedrige Temperatur zerstört Dichtungsring eines der SRBs, ET explodiert, Besatzung kommt ums Leben und Shuttle geht verloren
+26;29.09.1988;STS-26;Discovery;LC-39B;Edwards AFB;TDRS-3 ausgesetzt
+27;02.12.1988;STS-27;Atlantis;LC-39B;Edwards AFB;Spionagesatellit Lacrosse 1 ausgesetzt
+28;13.03.1989;STS-29;Discovery;LC-39B;Edwards AFB;TDRS-4 ausgesetzt, Versuche mit Hühnerembryos
+29;04.05.1989;STS-30;Atlantis;LC-39B;Edwards AFB;Venussonde Magellan ausgesetzt
+30;08.08.1989;STS-28;Columbia;LC-39B;Edwards AFB;SDS-2 ausgesetzt
+31;18.10.1989;STS-34;Atlantis;LC-39B;Edwards AFB;Jupitersonde Galileo ausgesetzt, erste Fotos von Blitzen, die die Gewitterwolken nach oben verlassen
+32;23.11.1989;STS-33;Discovery;LC-39B;Edwards AFB;Magnum-Satellit ausgesetzt
+33;09.01.1990;STS-32;Columbia;LC-39A;Edwards AFB;SYNCOM IV-5 ausgesetzt,
+34;28.02.1990;STS-36;Atlantis;LC-39A;Edwards AFB;KH-11 Kennan ausgesetzt
+35;24.04.1990;STS-31;Discovery;LC-39B;Edwards AFB;Hubble-Weltraumteleskop ausgesetzt
+36;06.10.1990;STS-41;Discovery;LC-39B;Edwards AFB;Sonnensonde Ulysses ausgesetzt
+37;15.11.1990;STS-38;Atlantis;LC-39A;KSC;Magnum-Satellit ausgesetzt
+38;02.12.1990;STS-35;Columbia;LC-39B;Edwards AFB;ASTRO-1 Observatorium genutzt
+39;05.04.1991;STS-37;Atlantis;LC-39B;Edwards AFB;Compton Gamma Ray Observatory ausgesetzt
+40;28.04.1991;STS-39;Discovery;LC-39A;KSC;Mission für das Department of Defense (DoD)
+41;05.06.1991;STS-40;Columbia;LC-39B;Edwards AFB;Spacelab-Mission
+42;02.08.1991;STS-43;Atlantis;LC-39A;KSC;TDRS ausgesetzt
+43;12.09.1991;STS-48;Discovery;LC-39A;Edwards AFB;Upper Atmosphere Research Satellite ausgesetzt
+44;24.11.1991;STS-44;Atlantis;LC-39B;Edwards AFB;Defense Support Program Satellit ausgesetzt
+45;22.01.1992;STS-42;Discovery;LC-39A;Edwards AFB;International Microgravity Laboratory-1 (IML-1)
+46;24.03.1992;STS-45;Atlantis;LC-39A;KSC;Atmospheric Laboratory for Applications and Science (ATLAS-1)
+47;07.05.1992;STS-49;Endeavour;LC-39B;Edwards AFB;Reparatur von Intelsat VI
+48;25.06.1992;STS-50;Columbia;LC-39A;KSC;United States Microgravity Laboratory-1 (USML-1)
+49;31.07.1992;STS-46;Atlantis;LC-39B;Edwards AFB;"Tethered Satellite System-1 (TSS-1); European Retrievable Carrier (EURECA)"
+50;12.09.1992;STS-47;Endeavour;LC-39B;Edwards AFB;Spacelab-J
+51;22.10.1992;STS-52;Columbia;LC-39B;Edwards AFB;"U.S. Microgravity Payload-1 (USMP-1); Laser Geodynamic Satellite-II (LAGEOS-II)"
+52;02.12.1992;STS-53;Discovery;LC-39A;Edwards AFB;Geheime Mission für das Department of Defense (DoD)
+53;13.01.1993;STS-54;Endeavour;LC-39B;Edwards AFB;TDRS ausgesetzt
+54;08.04.1993;STS-56;Discovery;LC-39B;KSC;Atmospheric Laboratory for Applications and Science-2 (ATLAS-2)
+55;26.04.1993;STS-55;Columbia;LC-39A;Edwards AFB;D-2 Spacelab-Mission
+56;21.06.1993;STS-57;Endeavour;LC-39B;Edwards AFB;"Spacehab-1; European Retrievable Carrier (EURECA) geborgen"
+57;12.09.1993;STS-51;Discovery;LC-39B;Edwards AFB;Advanced Communications Technology Satellite (ACTS)
+58;18.10.1993;STS-58;Columbia;LC-39B;Edwards AFB;Spacelab SLS-2
+59;02.12.1993;STS-61;Endeavour;LC-39B;KSC;Wartung am Hubble-Weltraumteleskop
+60;03.02.1994;STS-60;Discovery;LC-39A;KSC;Wake Shield Facility, Spacehab
+61;04.03.1994;STS-62;Columbia;LC-39B;KSC;United States Microgravity Payload-2
+62;09.04.1994;STS-59;Endeavour;LC-39A;KSC;Space Radar Laboratory-1
+63;08.07.1994;STS-65;Columbia;LC-39A;KSC;International Microgravity Laboratory-2 (IML-2)
+64;09.09.1994;STS-64;Discovery;LC-39B;Edwards AFB;LIDAR In-Space Technology Experiment (LITE)
+65;30.09.1994;STS-68;Endeavour;LC-39A;Edwards AFB;Space Radar Laboratory-2
+66;03.11.1994;STS-66;Atlantis;LC-39B;Edwards AFB;Atmospheric Laboratory for Applications and Sciences-3 (ATLAS-03)
+67;03.02.1995;STS-63;Discovery;LC-39B;KSC;Mir Rendezvous, Spacehab
+68;02.03.1995;STS-67;Endeavour;LC-39A;Edwards AFB;ASTRO-2
+69;27.06.1995;STS-71;Atlantis;LC-39A;KSC;1. Shuttle-Mir Docking
+70;13.07.1995;STS-70;Discovery;LC-39B;KSC;Tracking Data and Relay Satellite-G
+71;07.09.1995;STS-69;Endeavour;LC-39A;KSC;"SPARTAN 201-03; Wake Shield Facility-2"
+72;20.10.1995;STS-73;Columbia;LC-39B;KSC;United States Microgravity Laboratory-2 (USML-2)
+73;12.11.1995;STS-74;Atlantis;LC-39A;KSC;2. Shuttle-Mir Docking
+74;11.01.1996;STS-72;Endeavour;LC-39B;KSC;Space Flyer Unit
+75;22.02.1996;STS-75;Columbia;LC-39B;KSC;Tethered Satellite System Reflight (TSS-1R)
+76;22.03.1996;STS-76;Atlantis;LC-39B;Edwards AFB;3. Shuttle-Mir Docking, Spacehab
+77;19.05.1996;STS-77;Endeavour;LC-39B;KSC;SPARTAN, Spacehab
+78;20.06.1996;STS-78;Columbia;LC-39B;KSC;Life and Microgravity Spacelab (LMS)
+79;16.09.1996;STS-79;Atlantis;LC-39A;KSC;4. Shuttle-Mir Docking, Spacehab
+80;19.11.1996;STS-80;Columbia;LC-39B;KSC;ORFEUS-SPAS II
+81;12.01.1997;STS-81;Atlantis;LC-39B;KSC;5. Shuttle-Mir Docking, Spacehab
+82;11.02.1997;STS-82;Discovery;LC-39A;KSC;Wartung am Hubble-Weltraumteleskop
+83;04.04.1997;STS-83;Columbia;LC-39A;KSC;Microgravity Science Laboratory-1 (MSL-1)
+84;15.05.1997;STS-84;Atlantis;LC-39A;KSC;6. Shuttle-Mir Docking, Spacehab
+85;01.07.1997;STS-94;Columbia;LC-39A;KSC;Microgravity Science Laboratory-1
+86;07.08.1997;STS-85;Discovery;LC-39A;KSC;CRISTA-SPAS-2
+87;26.09.1997;STS-86;Atlantis;LC-39A;KSC;7. Shuttle-Mir Docking, Spacehab
+88;19.11.1997;STS-87;Columbia;LC-39B;KSC;United States Microgravity Payload-4
+89;23.01.1998;STS-89;Endeavour;LC-39A;KSC;8. Shuttle-Mir Docking, Spacehab
+90;17.04.1998;STS-90;Columbia;LC-39B;KSC;Spacelab
+91;02.06.1998;STS-91;Discovery;LC-39A;KSC;9. Shuttle-Mir Docking, Spacehab
+92;29.10.1998;STS-95;Discovery;LC-39B;KSC;Spacehab
+93;04.12.1998;STS-88;Endeavour;LC-39A;KSC;1. ISS-Mission (Knoten Unity)
+94;27.05.1999;STS-96;Discovery;LC-39B;KSC;ISS-Mission, Spacehab
+95;23.07.1999;STS-93;Columbia;LC-39B;KSC;Chandra-Röntgenteleskop
+96;20.12.1999;STS-103;Discovery;LC-39B;KSC;Wartung am Hubble-Weltraumteleskop
+97;11.02.2000;STS-99;Endeavour;LC-39A;KSC;Shuttle Radar Topography Mission (SRTM)
+98;19.05.2000;STS-101;Atlantis;LC-39A;KSC;ISS-Mission, Spacehab
+99;08.09.2000;STS-106;Atlantis;LC-39B;KSC;ISS-Mission, Spacehab
+100;11.10.2000;STS-92;Discovery;LC-39A;Edwards AFB;ISS-Mission (Z1-Trägerstruktur, Andockstutzen)
+101;01.12.2000;STS-97;Endeavour;LC-39B;KSC;ISS-Mission (P6-Trägerstruktur mit Solarzellenanlage)
+102;07.02.2001;STS-98;Atlantis;LC-39A;Edwards AFB;ISS-Mission (US-Labor Destiny)
+103;08.03.2001;STS-102;Discovery;LC-39B;KSC;ISS-Mission: Logistik-Modul Leonardo, Spacehab
+104;19.04.2001;STS-100;Endeavour;LC-39A;Edwards AFB;ISS-Mission: Logistik-Modul Raffaello, Roboter-Arm
+105;12.07.2001;STS-104;Atlantis;LC-39B;KSC;ISS-Mission (Luftschleuse Quest)
+106;10.08.2001;STS-105;Discovery;LC-39A;KSC;ISS-Mission: Logistik-Modul Leonardo, Spacehab
+107;05.12.2001;STS-108;Endeavour;LC-39B;KSC;ISS-Mission: Logistik-Modul Raffaello
+108;01.03.2002;STS-109;Columbia;LC-39A;KSC;Wartung am Hubble-Weltraumteleskop
+109;08.04.2002;STS-110;Atlantis;LC-39B;KSC;ISS-Mission (S0-Trägerstruktur)
+110;05.06.2002;STS-111;Endeavour;LC-39A;Edwards AFB;ISS-Mission: Logistik-Modul Leonardo
+111;07.10.2002;STS-112;Atlantis;LC-39B;KSC;ISS-Mission (S1-Trägerstruktur)
+112;24.11.2002;STS-113;Endeavour;LC-39A;KSC;ISS-Mission (P1-Trägerstruktur)
+113;16.01.2003;STS-107;Columbia;LC-39A;–;FREESTAR, Spacehab, Shuttle beim Wiedereintritt in die Atmosphäre zerstört und teilweise verglüht
+114;26.07.2005;STS-114;Discovery;LC-39B;Edwards AFB;ISS-Mission: Logistik-Modul Raffaello, Spacehab
+115;04.07.2006;STS-121;Discovery;LC-39B;KSC;ISS-Mission ULF1.1: Logistik-Modul Leonardo, Spacehab
+116;09.09.2006;STS-115;Atlantis;LC-39B;KSC;ISS-Mission 12A: P3/P4-Trägerstruktur mit Solarzellenanlage, Spacehab
+117;10.12.2006;STS-116;Discovery;LC-39B;KSC;ISS-Mission 12A.1: P5-Trägerstruktur und Spacehab-SM
+118;08.06.2007;STS-117;Atlantis;LC-39A;Edwards AFB;ISS-Mission 13A: S3/S4-Trägerstruktur mit Solarzellenanlage
+119;08.08.2007;STS-118;Endeavour;LC-39A;KSC;ISS-Mission 13A.1: S5-Trägerstruktur, Spacehab-SM und ESP3
+120;23.10.2007;STS-120;Discovery;LC-39A;KSC;ISS-Mission 10A: Harmony
+121;07.02.2008;STS-122;Atlantis;LC-39A;KSC;ISS-Mission 1E: ESA-Modul Columbus
+122;11.03.2008;STS-123;Endeavour;LC-39A;KSC;ISS-Mission 1J/A: JAXA-Experiment-Logistik-Modul
+123;31.05.2008;STS-124;Discovery;LC-39A;KSC;ISS-Mission 1J: JAXA-Modul Kib? und japanischer Roboterarm
+124;15.11.2008;STS-126;Endeavour;LC-39A;Edwards AFB;ISS-Mission ULF2: Logistikmodul Leonardo
+125;15.03.2009;STS-119;Discovery;LC-39A;KSC;ISS-Mission 15A: S6-Trägerstruktur mit der letzten Solarzellenanlage
+126;11.05.2009;STS-125;Atlantis;LC-39A;Edwards AFB;Letzte Wartung am Hubble-Weltraumteleskop
+127;15.07.2009;STS-127;Endeavour;LC-39A;KSC;ISS-Mission 2J/A: Jap. Experiment- und Logistik-Plattform, DRAGONSat, ANDE-2
+128;29.08.2009;STS-128;Discovery;LC-39A;Edwards AFB;ISS-Mission 17A: Logistikmodul Leonardo
+129;16.11.2009;STS-129;Atlantis;LC-39A;KSC;ISS-Mission ULF3: EXPRESS Logistics Carrier 1 und 2
+130;08.02.2010;STS-130;Endeavour;LC-39A;KSC;ISS-Mission 20A: Tranquility und Cupola (Aussichtskuppel)
+131;05.04.2010;STS-131;Discovery;LC-39A;KSC;ISS-Mission 19A: Logistikmodul Leonardo
+132;14.05.2010;STS-132;Atlantis;LC-39A;KSC;ISS-Mission ULF4: Logistik-Flug, ICC-VLD, Rasswet
+133;24.02.2011;STS-133;Discovery;LC-39A;KSC;ISS-Mission ULF5: Permanent Multi-Purpose Module Leonardo, EXPRESS Logistics Carrier 4
+134;16.05.2011;STS-134;Endeavour;LC-39A;KSC;ISS-Mission ULF6: Alpha-Magnet-Spektrometer, EXPRESS Logistics Carrier 3
+135;08.07.2011;STS-135;Atlantis;LC-39A;KSC;ISS-Mission (Nutzlast: MPLM mit LMC)

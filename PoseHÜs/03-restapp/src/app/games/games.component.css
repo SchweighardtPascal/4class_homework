@@ -1,0 +1,29 @@
+.games-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.games-table th, .games-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.games-table th {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+}
+
+.games-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.games-table tbody tr:hover {
+  background-color: #ddd;
+}
+
+.games-table td {
+  min-width: 50px;
+}
